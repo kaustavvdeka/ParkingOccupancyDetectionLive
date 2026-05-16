@@ -1,0 +1,30 @@
+# =====================================================
+# Traffic Occupancy Detection System - Dependencies
+# =====================================================
+
+# Core Framework
+streamlit>=1.31.0
+
+# Computer Vision & AI
+ultralytics>=8.2.0
+opencv-python-headless>=4.9.0
+numpy>=1.24.0
+torch>=2.0.0
+torchvision>=0.15.0
+Pillow>=10.0.0
+
+# Tracking
+scipy>=1.11.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# Data & Analytics
+pandas>=2.1.0
+plotly>=5.18.0
+
+# Utilities
+python-dotenv>=1.0.0
+
+# Export
+openpyxl>=3.1.0
